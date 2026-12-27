@@ -1,3 +1,6 @@
+0.4.4, December 27, 2026
+Busiest devices right now lists only devices that are using data, and its name says how many are busy.
+
 0.4.3, December 27, 2026
 Lists no longer disappear after you visit Network usage or All other router settings. This is why Busiest devices could look empty.
 
