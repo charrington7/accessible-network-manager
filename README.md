@@ -29,6 +29,10 @@ After that, the app tells you when there is a new version and can install it for
 
 The user guide comes with the app, in the Start menu and the Help menu.
 
+## Questions and problems
+
+Email [contact@christopherharrington.net](mailto:contact@christopherharrington.net), or choose Contact or report a problem in the app's Help menu. You can also [open an issue here](https://github.com/charrington7/accessible-network-manager/issues), which is public. Never send your UniFi key or a password.
+
 ## Your privacy
 
 Your keys and passwords are encrypted by Windows on your own computer. They go only to your router, or to UniFi's cloud if you sign in that way. Once a day the app asks GitHub whether there is a new version, and you can turn that off.

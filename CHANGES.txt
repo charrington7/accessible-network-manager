@@ -1,3 +1,6 @@
+0.3.2, December 26, 2026
+The user guide is rewritten as a full manual, with a chapter for each job. A new item in the Help menu, Contact or report a problem, starts an email with the details needed to help you.
+
 0.3.1, December 26, 2026
 The app can now update itself. It checks once a day, tells you what is new, and installs only when you say so. You can also choose Check for updates in the Help menu.
 
