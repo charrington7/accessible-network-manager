@@ -15,8 +15,11 @@ After that, the app tells you when there is a new version and can install it for
 ## What it does
 
 - Every section and setting in plain words, with help on F1
+- A check that tells you where an internet problem is, and a security check-up
+- A record of your changes, so you can undo one days later
+- Settings for each port and Wi-Fi radio
 - Data used by month, day and device, kept for as long as you like
-- Alerts for new devices, internet outages and data limits
+- Alerts for new devices, devices you choose, internet outages and data limits
 - Firewall rules made by answering plain questions
 - Pausing the internet for a device, now or on a schedule
 - A home VPN, new Wi-Fi networks, speed tests and a weekly summary
