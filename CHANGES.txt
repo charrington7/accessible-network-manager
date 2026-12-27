@@ -1,3 +1,6 @@
+0.3.4, December 26, 2026
+First seen, last seen and other dates are read as a normal date and time. Running times are read in days and hours, and data in megabytes and gigabytes. Ctrl+C copies the value you are on, and Ctrl+Shift+C copies one part of a line. Make a firewall rule straight from a device. Press F4 in an address box to search your own devices and fill it in.
+
 0.3.3, December 26, 2026
 The app is now called Accessible Network Manager for UniFi, so it is clear which routers it works with. Your shortcuts are renamed. Your routers, keys and history stay where they are.
 
