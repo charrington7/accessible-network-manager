@@ -1,0 +1,11 @@
+0.3.1, December 26, 2026
+The app can now update itself. It checks once a day, tells you what is new, and installs only when you say so. You can also choose Check for updates in the Help menu.
+
+0.3.0, December 26, 2026
+Make firewall rules and other rules by answering plain questions. Pause the internet for a device, now or on a schedule. Set up a home VPN. Make a new Wi-Fi network, including one for guests. Run speed tests and compare them with your plan. Read a weekly summary.
+
+0.2, December 26, 2026
+Built-in help for every setting. Network usage by month, day and device, kept for as long as you like. Alerts for new devices, outages and data limits. A key that speaks your internet speed from anywhere in Windows.
+
+0.1, December 26, 2026
+First test version.
