@@ -1,3 +1,7 @@
+0.4.1, December 27, 2026
+With a cloud key, the app no longer asks UniFi for too much at once. If UniFi does ask it to slow down, it waits and tries again by itself.
+Moving through Sections no longer cuts off a section's name to say how many items it has.
+
 0.4.0, December 27, 2026
 Find out what is wrong with your internet with Ctrl+I. A security check-up finds risks and can fix many of them. Look back at every change you made, and undo one days later. Allow a device on Wi-Fi in one step. Hear a device's history, and be told when a device comes or goes. Change ports and Wi-Fi radios, and scan for busy channels. Save router backups on your computer. See all your routers in one list. Lists of devices update by themselves.
 
