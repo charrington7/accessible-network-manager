@@ -1,3 +1,6 @@
+0.4.2, December 27, 2026
+Busiest devices and Connected devices no longer sit empty after connecting while the app fetches device names. A Troubleshooting log in the Help menu records what the app did, to help find problems.
+
 0.4.1, December 27, 2026
 With a cloud key, the app no longer asks UniFi for too much at once. If UniFi does ask it to slow down, it waits and tries again by itself.
 Moving through Sections no longer cuts off a section's name to say how many items it has.
