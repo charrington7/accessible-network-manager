@@ -1,3 +1,6 @@
+0.3.6, December 27, 2026
+Everything the router keeps about a device has a plain name and an explanation. The kind of device, brand, model and operating system are given in words instead of code numbers. Networks say what they are, such as "Default, your main network, used by Home Wi-Fi". Sent and received for a connected device are now the right way round.
+
 0.3.5, December 27, 2026
 Last seen is now right for devices that have been connected for a long time. All known and blocked devices says "connected now" for each one that is connected.
 
