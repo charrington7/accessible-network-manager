@@ -1,3 +1,6 @@
+0.3.3, December 26, 2026
+The app is now called Accessible Network Manager for UniFi, so it is clear which routers it works with. Your shortcuts are renamed. Your routers, keys and history stay where they are.
+
 0.3.2, December 26, 2026
 The user guide is rewritten as a full manual, with a chapter for each job. A new item in the Help menu, Contact or report a problem, starts an email with the details needed to help you.
 

@@ -1,4 +1,4 @@
-# Accessible Network Manager
+# Accessible Network Manager for UniFi
 
 A Windows app for managing UniFi routers with a keyboard and a screen reader. It works with JAWS, NVDA and Narrator, and needs no scripts.
 
