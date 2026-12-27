@@ -1,3 +1,6 @@
+0.4.3, December 27, 2026
+Lists no longer disappear after you visit Network usage or All other router settings. This is why Busiest devices could look empty.
+
 0.4.2, December 27, 2026
 Busiest devices and Connected devices no longer sit empty after connecting while the app fetches device names. A Troubleshooting log in the Help menu records what the app did, to help find problems.
 
